@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Dancing Script", cursive;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-romantic-pink: #fce4ec;
+  --color-romantic-rose: #f06292;
+  --color-romantic-dark: #2d1b2e;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-romantic-pink text-romantic-dark font-sans overflow-x-hidden;
+}
+
+.glass-card {
+  @apply bg-white/40 backdrop-blur-md border border-white/20 rounded-2xl shadow-xl;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+}
+
+.heart {
+  position: fixed;
+  font-size: 1.5rem;
+  pointer-events: none;
+  z-index: 50;
+  animation: float linear forwards;
+}
